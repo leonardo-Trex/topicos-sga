@@ -5,7 +5,7 @@ import com.fasterxml.jackson.annotation.JsonFormat.Shape;
 
 @JsonFormat(shape = Shape.OBJECT)
 public enum Regiao {
-    CENTRO_OESTE(1l, "Centro-Oeste"),
+    CENTRO_OESTE(1l, "Centrro-Oeste"),
     NORDESTE(2l, "Nordeste"),
     NORTE(3l, "Norte"),
     SUDESTE(4l, "Sudeste"),
