@@ -2,7 +2,6 @@ package br.unitins.topicos1.sga.service;
 
 import java.util.List;
 
-import br.unitins.topicos1.sga.dto.EstadoDTO;
 import br.unitins.topicos1.sga.model.Estado;
 import br.unitins.topicos1.sga.repository.EstadoRepository;
 import jakarta.enterprise.context.ApplicationScoped;
@@ -27,7 +26,6 @@ public class EstadoServiceImpl implements EstadoService {
 
     @Override
     public Estado findBySigla(String sigla) {
-        // TODO Auto-generated method stub
         throw new UnsupportedOperationException("Unimplemented method 'findBySigla'");
     }
 
@@ -38,10 +36,8 @@ public class EstadoServiceImpl implements EstadoService {
 
     @Override
     @Transactional
-    public Estado create(EstadoDTO dto) {
-        Estado estado = new Estado();
-        estado.setNome(dto.nome());
-        estado.setSigla(dto.sigla());
+    public Estado create(Estado estado) {
+        
        
         repository.persist(estado);
         return estado;
@@ -49,15 +45,18 @@ public class EstadoServiceImpl implements EstadoService {
 
     @Override
     @Transactional
-    public void update(Long id, EstadoDTO dto) {
-        Estado estado = findById(id);
-
-        estado.setNome(dto.nome());
-        estado.setSigla(dto.sigla());
+    public void update(Long id, Estado estado) {
+       
+        Estado e = findById(id);
+       
+        e.setNome(estado.getNome());
+        e.setSigla(estado.getSigla());
+        e.setRegiao(estado.getRegiao());
     }
 
     @Override
     public void delete(Long id) {
+        
         repository.deleteById(id);
     }
     
