@@ -9,3 +9,4 @@ insert into estado (sigla, nome, codigo_regiao) values('TO', 'Tocantins', 'NORTE
 insert into estado (sigla, nome, codigo_regiao) values('GO', 'Goiás', 'CENTRO_OESTE');
 insert into estado (sigla, nome, codigo_regiao) values('SP', 'São Paulo', 'SUDESTE');
 insert into estado (sigla, nome, codigo_regiao) values('RJ', 'Rio de Janeiro', 'SUDESTE');
+insert into estado (sigla, nome, codigo_regiao) values('PR', 'Paraná', 'SUL');
